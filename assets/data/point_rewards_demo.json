@@ -1,0 +1,63 @@
+{
+  "balancePoints": 250,
+  "rank": 42,
+  "expiryMonths": 12,
+  "earnWays": [
+    {
+      "id": "earn_bill",
+      "valueLabel": "20",
+      "title": "Bill upload",
+      "isHighlighted": false
+    },
+    {
+      "id": "earn_review",
+      "valueLabel": "50",
+      "title": "Review",
+      "isHighlighted": false
+    },
+    {
+      "id": "earn_watch",
+      "valueLabel": "5",
+      "title": "Watch reel",
+      "isHighlighted": false
+    },
+    {
+      "id": "earn_share",
+      "valueLabel": "10",
+      "title": "Share",
+      "isHighlighted": false
+    },
+    {
+      "id": "earn_refer",
+      "valueLabel": "50",
+      "title": "Refer a friend",
+      "isHighlighted": false
+    },
+    {
+      "id": "earn_creator",
+      "valueLabel": "+",
+      "title": "Creator bonus",
+      "isHighlighted": true
+    }
+  ],
+  "coupons": [
+    {
+      "id": "coupon_50",
+      "valueLabel": "₹50",
+      "title": "₹50 shopping coupon",
+      "requiredPoints": 100
+    },
+    {
+      "id": "coupon_250",
+      "valueLabel": "₹250",
+      "title": "₹250 shopping coupon",
+      "requiredPoints": 500
+    },
+    {
+      "id": "coupon_500",
+      "valueLabel": "₹500",
+      "title": "₹500 shopping coupon",
+      "requiredPoints": 1000
+    }
+  ]
+}

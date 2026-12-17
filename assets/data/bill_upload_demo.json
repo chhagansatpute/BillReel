@@ -1,0 +1,38 @@
+{
+  "appName": "BillReel",
+  "headerTitle": "Upload a bill",
+  "quotaUsed": 7,
+  "quotaLimit": 10,
+  "quotaResetNote": "Resets on the 1st. Maximum 2 bills per category.",
+  "rewardPoints": 20,
+  "selectedCategory": "Grocery",
+  "categories": [
+    {
+      "name": "Grocery",
+      "used": 1,
+      "maxLimit": 2
+    },
+    {
+      "name": "Electronics",
+      "used": 0,
+      "maxLimit": 2
+    },
+    {
+      "name": "Clothing",
+      "used": 2,
+      "maxLimit": 2
+    },
+    {
+      "name": "Beauty",
+      "used": 0,
+      "maxLimit": 2
+    }
+  ],
+  "detectedBill": {
+    "amount": 1240,
+    "billDate": "28 Nov 2026",
+    "itemsFound": 12,
+    "scanStatus": "scanOk",
+    "storeName": "BillReel Fresh Mart"
+  }
+}

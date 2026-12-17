@@ -1,0 +1,43 @@
+{
+  "details": {
+    "bill_1": {
+      "billNumber": "#BILL-1024",
+      "storeName": "FreshMart Superstore",
+      "paymentMode": "UPI",
+      "reviewNote": "Bill verified and 20 reward points credited.",
+      "lineItems": [
+        { "name": "Organic Milk & Dairy", "quantity": 4, "price": 320 },
+        { "name": "Fresh Vegetables & Fruits", "quantity": 5, "price": 540 },
+        { "name": "Whole Wheat Staples", "quantity": 3, "price": 380 }
+      ]
+    },
+    "bill_2": {
+      "billNumber": "#BILL-1019",
+      "storeName": "Croma Electronics",
+      "paymentMode": "Credit Card",
+      "reviewNote": "Review usually completes within 24 hours.",
+      "lineItems": [
+        { "name": "Wireless Earbuds Pro", "quantity": 1, "price": 3999 }
+      ]
+    },
+    "bill_3": {
+      "billNumber": "#BILL-1012",
+      "storeName": "Trends Fashion Hub",
+      "paymentMode": "UPI",
+      "reviewNote": "Bill verified and 20 reward points credited.",
+      "lineItems": [
+        { "name": "Cotton Casual Shirt", "quantity": 2, "price": 1450 },
+        { "name": "Denim Chinos", "quantity": 1, "price": 700 }
+      ]
+    },
+    "bill_4": {
+      "billNumber": "#BILL-1006",
+      "storeName": "Glow Beauty Studio",
+      "paymentMode": "Cash",
+      "reviewNote": "Bill not readable — please ensure all 4 corners and total amount are clearly visible.",
+      "lineItems": [
+        { "name": "Vitamin C Serum", "quantity": 1, "price": 560 }
+      ]
+    }
+  }
+}

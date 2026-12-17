@@ -1,0 +1,43 @@
+{
+  "uploadedThisMonth": 7,
+  "maxBillsPerMonth": 10,
+  "pointsFromBills": 140,
+  "bills": [
+    {
+      "id": "bill_1",
+      "category": "Grocery",
+      "amount": 1240,
+      "dateLabel": "28 Nov 2026",
+      "detailLabel": "12 items",
+      "status": "approved",
+      "points": 20
+    },
+    {
+      "id": "bill_2",
+      "category": "Electronics",
+      "amount": 3999,
+      "dateLabel": "25 Nov 2026",
+      "detailLabel": "1 item",
+      "status": "pending",
+      "points": 20
+    },
+    {
+      "id": "bill_3",
+      "category": "Clothing",
+      "amount": 2150,
+      "dateLabel": "19 Nov 2026",
+      "detailLabel": "3 items",
+      "status": "approved",
+      "points": 20
+    },
+    {
+      "id": "bill_4",
+      "category": "Beauty",
+      "amount": 560,
+      "dateLabel": "12 Nov 2026",
+      "detailLabel": "Bill not readable",
+      "status": "rejected",
+      "points": 0
+    }
+  ]
+}

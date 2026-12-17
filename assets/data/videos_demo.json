@@ -1,0 +1,90 @@
+[
+  {
+    "id": "reel_mixer_1",
+    "feeds": ["forYou"],
+    "creatorHandle": "@riya.reviews",
+    "creatorInitial": "R",
+    "caption": "Honest review: is this mixer grinder worth ₹2,499?",
+    "hashtags": "#productreview #electronics #kitchen",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+    "likesCount": 1200,
+    "commentsCount": 86,
+    "isLiked": true,
+    "isFollowing": false,
+    "watchRewardPoints": 5,
+    "shareRewardPoints": 10,
+    "initialProgress": 0.62,
+    "comments": [
+      "Super helpful review, ordered one today!",
+      "Does it make much noise on speed 3?"
+    ],
+    "relatedOffers": [
+      {
+        "id": "vo_mixer_1",
+        "title": "₹300 off on Prestige Mixer",
+        "subtitle": "Valid for 4 days · Electronics",
+        "isClaimed": false
+      },
+      {
+        "id": "vo_mixer_2",
+        "title": "Extra 2x bill points on kitchen",
+        "subtitle": "Min spend ₹1,500",
+        "isClaimed": false
+      }
+    ]
+  },
+  {
+    "id": "reel_electronics_1",
+    "feeds": ["forYou", "following"],
+    "creatorHandle": "@tech.arjun",
+    "creatorInitial": "A",
+    "caption": "Top 5 gadgets under ₹2,000 that actually last!",
+    "hashtags": "#gadgets #electronics #budgettech",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+    "likesCount": 840,
+    "commentsCount": 42,
+    "isLiked": false,
+    "isFollowing": true,
+    "watchRewardPoints": 5,
+    "shareRewardPoints": 10,
+    "initialProgress": 0.35,
+    "comments": [
+      "Loved number 3 on this list!"
+    ],
+    "relatedOffers": [
+      {
+        "id": "vo_tech_1",
+        "title": "Flat 15% off on audio accessories",
+        "subtitle": "Code: AUDIO15",
+        "isClaimed": false
+      }
+    ]
+  },
+  {
+    "id": "reel_clothing_1",
+    "feeds": ["following", "forYou"],
+    "creatorHandle": "@meera.styles",
+    "creatorInitial": "M",
+    "caption": "Festive outfit haul review & fabric quality test",
+    "hashtags": "#festivewear #clothing #haul",
+    "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+    "likesCount": 950,
+    "commentsCount": 51,
+    "isLiked": false,
+    "isFollowing": true,
+    "watchRewardPoints": 5,
+    "shareRewardPoints": 10,
+    "initialProgress": 0.45,
+    "comments": [
+      "Color looks amazing!"
+    ],
+    "relatedOffers": [
+      {
+        "id": "vo_cloth_1",
+        "title": "₹200 cashback on festive ethnic wear",
+        "subtitle": "Valid till Sunday",
+        "isClaimed": false
+      }
+    ]
+  }
+]

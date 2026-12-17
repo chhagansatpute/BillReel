@@ -1,0 +1,56 @@
+[
+  {
+    "id": "notif_1",
+    "title": "You won a reward",
+    "message": "You are in this month's top 10 reviewers. Claim your gift voucher.",
+    "timeAgo": "10 min ago",
+    "type": "reward",
+    "section": "today",
+    "isRead": false
+  },
+  {
+    "id": "notif_2",
+    "title": "Bill approved",
+    "message": "Your electronics bill was approved. 20 points added.",
+    "timeAgo": "2 hours ago",
+    "type": "billApproved",
+    "section": "today",
+    "isRead": false
+  },
+  {
+    "id": "notif_3",
+    "title": "New offer for you",
+    "message": "Flat 20% off on groceries, ends in 3 days.",
+    "timeAgo": "Yesterday",
+    "type": "offer",
+    "section": "earlier",
+    "isRead": true
+  },
+  {
+    "id": "notif_4",
+    "title": "Bill slot available",
+    "message": "You have 3 bill uploads left this month.",
+    "timeAgo": "Yesterday",
+    "type": "billSlot",
+    "section": "earlier",
+    "isRead": true
+  },
+  {
+    "id": "notif_5",
+    "title": "Priya joined with your link",
+    "message": "You earned 50 referral points.",
+    "timeAgo": "2 days ago",
+    "type": "referral",
+    "section": "earlier",
+    "isRead": true
+  },
+  {
+    "id": "notif_6",
+    "title": "Your video got 100 likes",
+    "message": "Creator bonus points were added to your balance.",
+    "timeAgo": "3 days ago",
+    "type": "like",
+    "section": "earlier",
+    "isRead": true
+  }
+]

@@ -1,0 +1,28 @@
+{
+  "topShoppers": {
+    "entries": [
+      { "rank": 1, "name": "Sneha M.", "initial": "S", "score": 1860 },
+      { "rank": 2, "name": "Aman K.", "initial": "A", "score": 1420 },
+      { "rank": 3, "name": "Rohit P.", "initial": "R", "score": 1310 },
+      { "rank": 4, "name": "Pooja S.", "initial": "P", "score": 1190 },
+      { "rank": 5, "name": "Vikram D.", "initial": "V", "score": 1120 },
+      { "rank": 6, "name": "Neha J.", "initial": "N", "score": 1045 },
+      { "rank": 7, "name": "Karan T.", "initial": "K", "score": 980 }
+    ],
+    "currentUser": { "rank": 42, "name": "You", "initial": "S", "score": 250 },
+    "footerNote": "Top 100 users are shown. Top 10 reviewers by likes get a monthly gift such as a mobile or voucher."
+  },
+  "topReviewers": {
+    "entries": [
+      { "rank": 1, "name": "Pooja S.", "initial": "P", "score": 940 },
+      { "rank": 2, "name": "Sneha M.", "initial": "S", "score": 875 },
+      { "rank": 3, "name": "Vikram D.", "initial": "V", "score": 790 },
+      { "rank": 4, "name": "Aman K.", "initial": "A", "score": 680 },
+      { "rank": 5, "name": "Neha J.", "initial": "N", "score": 610 },
+      { "rank": 6, "name": "Rohit P.", "initial": "R", "score": 540 },
+      { "rank": 7, "name": "Karan T.", "initial": "K", "score": 495 }
+    ],
+    "currentUser": { "rank": 18, "name": "You", "initial": "S", "score": 165 },
+    "footerNote": "Top 100 users are shown. Top 10 reviewers by likes get a monthly gift such as a mobile or voucher."
+  }
+}
